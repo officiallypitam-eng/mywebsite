@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unobvious® — For the Brands who Refuses to Blend</title>
+  <meta name="description" content="Unobvious — The obvious stop for brands ready to evolve. From insight to identity." />
+  
+  <!-- Favicon -->
+  <link rel="icon" href="./public/images/logo.svg" type="image/svg+xml" />
+  
+  <!-- Preload Fonts & Media -->
+  <link rel="preload" href="./public/fonts/PPPangramSans_Bold.otf" as="font" type="font/otf" crossorigin />
+  <link rel="preload" href="./public/fonts/PPNeueMontreal_Regular.otf" as="font" type="font/otf" crossorigin />
+  <link rel="preload" href="./public/images/hero_moodboard.jpg" as="image" />
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./src/styles/main.css" />
+
+  <!-- Vendor Scripts -->
+  <script src="./src/vendor/gsap.min.js"></script>
+  <script src="./src/vendor/ScrollTrigger.min.js"></script>
+  <script src="./src/vendor/lenis.min.js"></script>
+</head>
+<body class="antialiased">
+
+  <!-- 1. Lumos Preloader Intro -->
+  <div class="lumos-preloader" aria-hidden="true">
+    <div class="lumos-text">
+      <span class="lumos-char js-lumos-char">u</span>
+      <span class="lumos-char js-lumos-char">n</span>
+      <span class="lumos-char js-lumos-char">o</span>
+      <span class="lumos-char js-lumos-char">b</span>
+      <span class="lumos-char js-lumos-char">v</span>
+      <span class="lumos-char js-lumos-char">i</span>
+      <span class="lumos-char js-lumos-char">o</span>
+      <span class="lumos-char js-lumos-char">u</span>
+      <span class="lumos-char js-lumos-char">s</span>
+    </div>
+  </div>
+
+  <!-- 2. Header & Main Navigation -->
+  <header class="main-header">
+    <nav class="main-nav" aria-label="main navigation">
+      <div class="nav-left">
+        <a class="logo js-header-element" href="/" aria-label="Unobvious Home">
+          <svg class="brand-logo-svg" viewBox="0 0 579 120" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 0 C11.55 0 23.1 0 35 0 C36.599 1.599 36.165 3.305 36.205 5.52 C36.215 6 36.215 6 36.266 8.432 C36.283 9.487 36.3 10.542 36.316 11.598 C36.337 12.672 36.358 13.747 36.379 14.822 C36.435 17.654 36.484 20.487 36.532 23.32 C36.582 26.209 36.638 29.097 36.693 31.986 C36.801 37.657 36.902 43.329 37 49 C37.337 48.586 37.673 48.172 38.02 47.745 C38.465 47.203 38.91 46.661 39.369 46.103 C39.589 45.834 39.589 45.834 40.701 44.473 C42.304 42.655 43.983 41.424 46.062 40.188 C46.713 39.789 47.364 39.391 48.035 38.98 C54.437 35.786 62.929 36.055 69.793 37.648 C78.901 40.953 85.861 47.234 90 56 C95.312 70.336 95.946 85.849 89.746 100.02 C85.541 108.776 79.154 115.057 69.902 118.336 C60.979 120.378 52.067 120.239 44.031 115.578 C40.856 113.112 39.033 110.456 37 107 C36.34 110.3 35.68 113.6 35 117 C23.45 117 11.9 117 0 117 C-1.634 115.366 -1.04 113.313 -1.062 111.062 C-1.074 110.146 -1.086 109.229 -1.098 108.285 C-1 106 -1 106 0 105 C1.98 104.835 1.98 104.835 12 104 C12 73.97 12 43.94 12 13 C8.04 12.67 4.08 12.34 0 12 C-1.634 10.366 -1.04 8.313 -1.062 6.062 C-1.074 5.146 -1.086 4.229 -1.098 3.285 C-1 1 -1 1 0 0 Z M40.25 57.875 C34.575 67.22 34.44 79.222 36.321 89.806 C37.979 96.055 41.684 101.485 46.812 105.375 C50.368 106.391 53.353 106.839 57 106 C62.783 102.742 66.193 98.077 68.316 91.867 C71.001 80.607 71.031 68.133 65.254 57.793 C62.586 53.978 59.622 50.659 54.98 49.492 C47.981 49.091 43.966 52.219 40.25 57.875 Z" transform="translate(363,0)"/>
+            <path d="M0 0 C10.882 9.621 17.91 23.096 18.965 37.729 C19.789 55.873 16.768 72.121 4.576 86.055 C-5.667 97.155 -19.215 103.491 -34.373 104.141 C-52.26 104.435 -68.654 101.682 -82.197 89.031 C-94.965 74.648 -99.154 57.965 -98.353 39.086 C-97.156 23.847 -90.64 9.951 -79.174 -0.195 C-56.875 -17.918 -22.156 -18.261 0 0 Z M-61.174 9.805 C-71.451 25.22 -72.119 45.315 -68.653 63.015 C-66.596 72.216 -62.964 80.533 -55.377 86.469 C-48.348 90.731 -40.72 91.791 -32.736 90.371 C-25.249 88.534 -20.133 84.981 -15.674 78.688 C-7.088 63.509 -6.734 41.344 -11.174 24.805 C-14.098 15.506 -18.02 7.966 -26.674 2.867 C-38.252 -2.432 -52.842 -0.033 -61.174 9.805 Z" transform="translate(336.173828125,15.1953125)"/>
+            <path d="M0 0 C0.524 -0.002 1.048 -0.004 1.588 -0.005 C3.315 -0.01 5.042 -0.007 6.769 -0.003 C7.971 -0.004 9.173 -0.005 10.374 -0.006 C12.89 -0.008 15.406 -0.006 17.922 -0.001 C21.149 0.005 24.376 0.001 27.603 -0.005 C30.083 -0.008 32.563 -0.007 35.043 -0.004 C36.234 -0.004 37.424 -0.005 38.614 -0.007 C40.275 -0.009 41.936 -0.006 43.598 0 C44.071 0 44.071 0 46.464 0.002 C48.734 0.129 48.734 0.129 50.734 1.129 C50.734 5.419 50.734 9.709 50.734 14.129 C50.404 14.459 50.074 14.789 49.734 15.129 C44.454 15.129 39.174 15.129 33.734 15.129 C33.689 22.076 33.652 29.022 33.631 35.969 C33.62 39.196 33.606 42.423 33.583 45.65 C33.561 48.775 33.549 51.901 33.544 55.026 C33.541 56.207 33.534 57.388 33.523 58.569 C33.467 64.827 33.69 70.92 34.614 77.117 C34.69 77.64 34.767 78.162 34.846 78.701 C35.852 84.798 37.908 90.696 42.699 94.821 C50.525 99.936 60.222 100.545 69.328 98.829 C75.263 97.247 79.634 94.444 82.734 89.129 C85.827 83.231 86.891 77.616 86.848 70.962 C86.848 70.366 86.848 69.771 86.848 69.157 C86.847 67.204 86.84 65.251 86.832 63.297 C86.83 61.937 86.828 60.576 86.827 59.216 C86.824 55.647 86.814 52.078 86.803 48.509 C86.793 44.862 86.788 41.215 86.783 37.569 C86.772 30.422 86.755 23.276 86.734 16.129 C86.26 16.11 85.786 16.09 85.297 16.069 C83.151 15.974 81.005 15.864 78.859 15.754 C78.113 15.723 77.366 15.693 76.597 15.661 C76.24 15.641 76.24 15.641 74.429 15.543 C74.1 15.528 74.1 15.528 72.43 15.448 C70.734 15.129 70.734 15.129 68.734 13.129 C68.734 9.499 68.734 5.869 68.734 2.129 C71.891 0.025 72.608 -0.118 76.206 -0.098 C76.656 -0.098 76.656 -0.098 78.935 -0.097 C79.904 -0.087 80.873 -0.077 81.871 -0.066 C82.875 -0.062 83.88 -0.059 84.885 -0.057 C87.523 -0.05 90.162 -0.03 92.8 -0.008 C95.495 0.013 98.19 0.022 100.885 0.032 C116.701 0.096 116.701 0.096 119.734 3.129 C119.734 6.429 119.734 9.729 119.734 13.129 C117.569 15.295 117.324 15.388 114.476 15.543 C113.851 15.582 113.226 15.621 112.582 15.661 C112.256 15.676 112.256 15.676 110.609 15.754 C110.28 15.774 110.28 15.774 108.613 15.872 C106.987 15.966 105.361 16.049 103.734 16.129 C103.731 16.503 103.731 16.503 103.716 18.396 C103.659 25.5 103.586 32.603 103.498 39.707 C103.454 43.358 103.415 47.009 103.388 50.659 C103.361 54.193 103.321 57.727 103.271 61.261 C103.254 62.598 103.243 63.935 103.237 65.273 C103.16 79.985 101.145 93.908 90.734 105.129 C89.136 106.497 87.455 107.641 85.672 108.754 C85.196 109.054 84.719 109.353 84.229 109.661 C70.568 117.839 51.847 117.886 36.734 114.129 C26.041 110.927 18.588 105.804 13.019 95.899 C7.173 84.016 7.577 69.958 7.636 57.024 C7.638 55.807 7.64 54.589 7.641 53.372 C7.645 50.207 7.654 47.043 7.665 43.878 C7.676 40.633 7.68 37.388 7.685 34.143 C7.696 27.805 7.713 21.467 7.734 15.129 C2.784 15.129 -2.166 15.129 -7.266 15.129 C-7.596 14.799 -7.926 14.469 -8.266 14.129 C-8.266 9.839 -8.266 5.549 -8.266 1.129 C-5.227 0.116 -3.179 0.003 0 0 Z" transform="translate(8.265869140625,3.87060546875)"/>
+            <path d="M0 0 C6.53 5.806 7.646 13.32 8.169 21.713 C8.229 24.45 8.226 27.18 8.195 29.918 C8.192 30.901 8.19 31.884 8.187 32.898 C8.179 35.47 8.16 38.043 8.137 40.616 C8.117 43.257 8.108 45.899 8.098 48.541 C8.076 53.694 8.041 58.847 8 64 C11.96 64 15.92 64 20 64 C21 65 21 65 21.098 67.285 C21.086 68.202 21.074 69.118 21.062 70.062 C21.053 70.982 21.044 71.901 21.035 72.848 C21 75 21 75 20 76 C5.15 76 -9.7 76 -25 76 C-26.123 73.755 -26.134 72.485 -26.125 70 C-26.126 69.649 -26.126 69.649 -26.133 67.875 C-26 66 -26 66 -25 64 C-23.515 63.835 -23.515 63.835 -16 63 C-15.932 57.254 -15.877 51.508 -15.845 45.761 C-15.829 43.092 -15.808 40.423 -15.774 37.754 C-15.735 34.679 -15.72 31.603 -15.707 28.527 C-15.692 27.579 -15.676 26.631 -15.66 25.654 C-15.659 20.321 -15.957 15.553 -19 11 C-22.94 9.03 -27.82 9.322 -31.973 10.613 C-36.95 13.097 -39.658 17.045 -42 22 C-42.785 24.681 -43.123 27.062 -43.114 29.851 C-43.113 30.591 -43.113 31.332 -43.113 32.094 C-43.108 32.883 -43.103 33.672 -43.098 34.484 C-43.097 34.892 -43.097 34.892 -43.093 36.956 C-43.088 39.554 -43.075 42.152 -43.062 44.75 C-43.057 46.514 -43.053 48.279 -43.049 50.043 C-43.038 54.362 -43.021 58.681 -43 63 C-40.03 63.33 -37.06 63.66 -34 64 C-34 67.63 -34 71.26 -34 75 C-34.33 75.33 -34.66 75.66 -35 76 C-49.85 76 -64.7 76 -80 76 C-80 72.04 -80 68.08 -80 64 C-78.02 63.835 -78.02 63.835 -68 63 C-67.67 45.51 -67.34 28.02 -67 10 C-71.29 10 -75.58 10 -80 10 C-80.021 8.206 -80.041 6.411 -80.062 4.562 C-80.072 3.997 -80.081 3.432 -80.09 2.85 C-80.097 1.566 -80.05 0.283 -80 -1 C-79.67 -1.33 -79.34 -1.66 -79 -2 C-68.44 -2 -57.88 -2 -47 -2 C-46 -1 -46 -1 -45.902 1.504 C-45.909 2.523 -45.921 3.543 -45.938 4.562 C-45.942 5.083 -45.947 5.603 -45.951 6.139 C-45.963 7.426 -45.981 8.713 -46 10 C-45.319 9.299 -44.639 8.597 -43.938 7.875 C-42.963 6.912 -41.984 5.954 -41 5 C-40.469 4.484 -39.938 3.969 -39.391 3.438 C-29.283 -5.835 -11.76 -7.892 0 0 Z" transform="translate(214,41)"/>
+            <path d="M0 0 C16.17 0 32.34 0 49 0 C49 3.96 49 7.92 49 12 C45.37 12 41.74 12 38 12 C42.617 25.489 47.741 38.752 53 52 C54.49 49.896 55.558 47.855 56.512 45.462 C56.792 44.765 57.072 44.068 57.361 43.349 C57.657 42.602 57.953 41.856 58.258 41.086 C58.566 40.316 58.874 39.545 59.191 38.752 C59.84 37.127 60.487 35.501 61.132 33.875 C62.125 31.376 63.122 28.879 64.121 26.383 C64.75 24.805 65.379 23.227 66.008 21.648 C66.308 20.897 66.608 20.146 66.917 19.373 C67.191 18.682 67.464 17.991 67.747 17.279 C67.989 16.668 68.232 16.058 68.482 15.429 C69 14 69 14 69 13 C65.7 12.67 62.4 12.34 59 12 C59 8.04 59 4.08 59 0 C70.55 0 82.1 0 94 0 C95 1 95 1 95.098 3.285 C95.086 4.202 95.074 5.118 95.062 6.062 C95.053 6.982 95.044 7.901 95.035 8.848 C95 11 95 11 94 12 C92.318 12.233 90.629 12.413 88.938 12.562 C88.018 12.646 87.099 12.73 86.152 12.816 C85.442 12.877 84.732 12.938 84 13 C82.326 16.705 80.66 20.414 79 24.125 C78.741 24.704 78.482 25.282 78.215 25.879 C74.615 33.939 71.12 42.04 67.711 50.184 C67.351 51.044 66.991 51.904 66.619 52.79 C64.824 57.083 63.037 61.379 61.258 65.678 C60.596 67.266 59.935 68.854 59.273 70.441 C58.972 71.177 58.67 71.912 58.359 72.67 C58.078 73.344 57.796 74.018 57.505 74.713 C57.262 75.302 57.018 75.892 56.767 76.499 C56 78 56 78 54 80 C50.37 80 46.74 80 43 80 C39.918 75.632 37.616 71.281 35.496 66.383 C35.176 65.656 34.856 64.93 34.526 64.181 C33.844 62.631 33.164 61.08 32.487 59.528 C30.719 55.478 28.932 51.437 27.148 47.395 C26.795 46.592 26.442 45.789 26.077 44.963 C23.188 38.406 20.254 31.871 17.27 25.357 C16.8 24.331 16.331 23.305 15.863 22.278 C15.225 20.878 14.583 19.48 13.941 18.082 C13.588 17.311 13.234 16.54 12.869 15.745 C12 14 12 14 11 13 C9.137 12.765 7.308 12.58 5.438 12.438 C3.643 12.293 1.849 12.149 0 12 C0 8.04 0 4.08 0 0 Z" transform="translate(460,39)"/>
+            <path d="M0 0 C3.023 1.925 6.138 4.13 7.672 7.457 C8.632 11.97 8.801 16.299 6.312 20.312 C3.633 23.727 1.196 25.671 -3.109 26.316 C-7.694 26.555 -11.127 26.155 -14.781 23.262 C-17.802 20.134 -19.141 16.826 -19.438 12.5 C-19.254 8.545 -17.59 5.908 -15 3 C-10.265 -1.161 -6.02 -1.816 0 0 Z" transform="translate(570,93)"/>
+          </svg>
+        </a>
+      </div>
+      <div class="nav-right">
+        <div class="nav-links">
+          <button class="nav-link-btn js-header-element" data-scroll-to="#services">Services</button>
+          <button class="nav-link-btn js-header-element" data-scroll-to="#about">About</button>
+          <a href="https://calendar.app.google/bsZwUtBj2QwSzgjs9" target="_blank" rel="noopener noreferrer" class="btn-book-call js-header-element">Book a Call</a>
+        </div>
+        <button class="mobile-menu-btn js-header-element" aria-label="Toggle Navigation Menu">Menu</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Fullscreen Menu Overlay -->
+  <div class="mobile-overlay" aria-hidden="true">
+    <div class="mobile-menu-items">
+      <a class="mobile-menu-link" href="#services">Services</a>
+      <a class="mobile-menu-link" href="#about">About</a>
+      <a class="mobile-menu-link" href="https://calendar.app.google/bsZwUtBj2QwSzgjs9" target="_blank" rel="noopener noreferrer" style="font-size: clamp(1.8rem, 6vw, 2.5rem); opacity: 0.85;">Book a Call</a>
+    </div>
+  </div>
+
+  <!-- Main Scrollable Content Container -->
+  <div class="content-wrapper">
+    <main>
+
+      <!-- 3. Hero Section (Stage 1 & Stage 2) -->
+      <section id="hero" class="hero-wrapper">
+        
+        <!-- Stage 1: Hero Banner & Headline -->
+        <div class="hero-stage-1">
+          <div class="hero-bg-media">
+            <img src="./public/images/hero_moodboard.jpg?v=20250817" alt="Unobvious Brand Narrative Artwork" />
+          </div>
+          <div class="hero-bg-overlay"></div>
+
+          <div class="hero-content">
+            <h1 class="hero-title hero-copy js-hero-title">
+              For the Brands who <span class="highlight-wrap"><span class="highlight-word">Refuses</span><svg class="highlighter-stroke" viewBox="0 0 280 44" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M 6,24 C 65,14 185,12 274,22 C 210,32 90,38 12,32 C 75,22 195,18 270,26" stroke-width="26" /></svg></span> to Blend
+            </h1>
+            <div class="hero-subrow">
+              <p class="hero-subtitle hero-subcopy js-hero-subtitle">
+                The obvious stop for brands ready to evolve.
+              </p>
+            </div>
+            <div class="hero-cta-wrap">
+              <a href="https://calendar.app.google/bsZwUtBj2QwSzgjs9" target="_blank" rel="noopener noreferrer" class="hero-get-in-touch-btn js-hero-cta">
+                <span>Book a FREE Audit</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="scroll-indicator">
+            <span class="scroll-text js-header-element">(scroll)</span>
+          </div>
+        </div>
+
+        <!-- Stage 2: Narrative & 3 Strategic Pillars -->
+        <div id="about" class="hero-stage-2">
+          <p class="hero-subcopy narrative-text js-appearing-text">
+            We partner with founders, executives, and ambitious teams to shape perception, build communities, and create brands people remember. From emerging ventures to global innovators, we turn ideas into distinctive voices, compelling stories, and experiences that travel beyond the screen.
+          </p>
+
+          <hr class="hero-divider" />
+
+          <div class="pillars-row">
+            <div class="pillars-spacer"></div>
+            <div class="pillars-content">
+              
+              <div class="pillar-item">
+                <h3 class="pillar-title js-appearing-text">End-to-End</h3>
+                <p class="pillar-desc js-appearing-text">
+                  From strategic direction to creator partnerships to high-performance digital presence, our process connects every touchpoint. Every project is approached with precision, cultural insight, and intent.
+                </p>
+              </div>
+
+              <div class="pillar-item">
+                <h3 class="pillar-title js-appearing-text">Built To Adapt</h3>
+                <p class="pillar-desc js-appearing-text">
+                  We don’t follow rigid playbooks or inflate scope. Our approach responds to real audiences, leaving room for iteration, experimentation, and evolution as priorities shift.
+                </p>
+              </div>
+
+              <div class="pillar-item">
+                <h3 class="pillar-title js-appearing-text">Always in</h3>
+                <p class="pillar-desc js-appearing-text">
+                  Nothing is locked in. Amplify, recalibrate, pause, or change direction — you stay in control at every stage of the collaboration.
+                </p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- 4. Full-Bleed Media Section (Section 3 Photo) -->
+      <section class="full-bleed-media" aria-label="Brand Visual Showcase">
+        <img src="./public/images/section3_tactile_moodboard.jpg?v=3" alt="Unobvious Visual Experience Showcase" />
+      </section>
+
+      <!-- 5. Straight Infinite Marquee Transition -->
+      <section class="marquee-transition-section" aria-label="Brand Philosophy Marquee">
+        <div class="straight-marquee-wrapper">
+          <div class="straight-marquee-track">
+            <div class="marquee-group">
+              <span class="marquee-item">The Obvious choice for Brands ready to do the UnObvious.</span>
+              <span class="marquee-item">The Obvious choice for Brands ready to do the UnObvious.</span>
+              <span class="marquee-item">The Obvious choice for Brands ready to do the UnObvious.</span>
+            </div>
+            <div class="marquee-group" aria-hidden="true">
+              <span class="marquee-item">The Obvious choice for Brands ready to do the UnObvious.</span>
+              <span class="marquee-item">The Obvious choice for Brands ready to do the UnObvious.</span>
+              <span class="marquee-item">The Obvious choice for Brands ready to do the UnObvious.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Services Section -->
+      <section id="services" class="services-section">
+        
+        <div class="services-top-row">
+          <div class="services-title-col">
+            <h2 class="js-category-title">Services</h2>
+          </div>
+          <div class="services-intro-col">
+            <p class="hero-subcopy js-appearing-text">
+              We create culture, build influence, and drive growth.
+            </p>
+            <p class="work-body-p js-appearing-text" style="color: rgba(240, 238, 233, 0.85); margin-top: 1rem;">
+              We connect brands with people through strategy, creativity, and ideas that get noticed.
+            </p>
+            <p class="work-tagline js-appearing-text" style="color: var(--color-light); margin-top: 2rem; letter-spacing: 0.08em; text-transform: uppercase;">
+              STRATEGY. INFLUENCE. CULTURE. IMPACT.
+            </p>
+            <p class="work-body-p js-appearing-text" style="color: rgba(240, 238, 233, 0.8); margin-top: 1rem;">
+              From creators to campaigns, we build brands that stay relevant, resonate, and move people to action.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 Service Cards Reel -->
+        <div class="services-reel">
+          
+          <!-- Card 1: Influencer Marketing -->
+          <article class="service-card js-service-card">
+            <span class="service-card-num">01</span>
+            <div class="service-card-header">
+              <h3 class="service-card-title">Influencer Marketing</h3>
+              <p class="service-card-tagline">Turn influence into impact.</p>
+            </div>
+            <ul class="service-card-list">
+              <li>· Influencer Strategy</li>
+              <li>· Creator Partnerships</li>
+              <li>· Campaign Management</li>
+              <li>· Content Collaborations</li>
+            </ul>
+          </article>
+
+          <!-- Card 2: Branding -->
+          <article class="service-card js-service-card">
+            <span class="service-card-num">02</span>
+            <div class="service-card-header">
+              <h3 class="service-card-title">Branding</h3>
+              <p class="service-card-tagline">Build a brand people remember.</p>
+            </div>
+            <ul class="service-card-list">
+              <li>· Brand Strategy</li>
+              <li>· Brand Identity</li>
+              <li>· Brand Positioning</li>
+              <li>· Brand Guidelines</li>
+            </ul>
+          </article>
+
+          <!-- Card 3: Social Media Marketing -->
+          <article class="service-card js-service-card">
+            <span class="service-card-num">03</span>
+            <div class="service-card-header">
+              <h3 class="service-card-title">Social Media Marketing</h3>
+              <p class="service-card-tagline">Make your brand part of the conversation.</p>
+            </div>
+            <ul class="service-card-list">
+              <li>· Social Strategy</li>
+              <li>· Content Creation</li>
+              <li>· Community Management</li>
+              <li>· Paid Social</li>
+            </ul>
+          </article>
+
+          <!-- Card 4: Experiential Marketing -->
+          <article class="service-card js-service-card">
+            <span class="service-card-num">04</span>
+            <div class="service-card-header">
+              <h3 class="service-card-title">Experiential Marketing</h3>
+              <p class="service-card-tagline">Create moments people remember.</p>
+            </div>
+            <ul class="service-card-list">
+              <li>· Brand Activations</li>
+              <li>· Experiential Campaigns</li>
+              <li>· Guerrilla Marketing</li>
+              <li>· Cultural Experiences</li>
+            </ul>
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- 8. Call to Action ("Ready to Start?") -->
+      <section class="cta-section">
+        <div class="cta-row">
+          <div class="cta-left">
+            <h2 class="js-category-title">Ready<br />to start ?</h2>
+          </div>
+          <div class="cta-right">
+            <p class="cta-text js-appearing-text">
+              If you’re looking to define your brand with clarity and intention,<br />
+              <span class="cta-text-bold">we’d love to hear from you.</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- 9. Fixed Parallax Footer (Revealed from behind content-wrapper) -->
+  <footer class="fixed-footer">
+    <div class="footer-top-spacer"></div>
+
+    <div class="footer-center">
+      <div class="footer-email-wrap">
+        <a href="https://calendar.app.google/bsZwUtBj2QwSzgjs9" target="_blank" rel="noopener noreferrer" class="footer-book-call-btn">
+          <span>Get in Touch</span>
+        </a>
+        <a href="mailto:be@unobvious.site" class="footer-email">
+          be@unobvious.site
+        </a>
+        <div class="footer-social-links">
+          <a href="https://www.instagram.com/beunobvious?igsh=dnQxc2I1bHNjZWls&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" class="footer-social-link">Instagram</a>
+          <a href="https://www.linkedin.com/company/beunobvious/" target="_blank" rel="noopener noreferrer" class="footer-social-link">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Application Entrypoint -->
+  <script type="module" src="./src/main.js?v=20250817"></script>
+</body>
+</html>
